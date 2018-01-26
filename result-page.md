@@ -14,5 +14,5 @@ In der Compare-Page kann man sehen, warum die entsprechende Publikation ausgesuc
 ### Feedback
 In der Feedback Komponent kann man bewerten, wie hilfreich das ausgewählte Ergebniss ist. Dieses Feedback wird zur Auswertung in der Datenbank gespeichert.
 
-# Print-View
+## Print-View
 Diese Seite ist dazu gedacht, die Ergebnisse als Pdf zu speichern via der Druck Funktion des Browsers.
